@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="main">
+      <header class="header">
+        <nav class="navbar navbar-expand-lg fixed-top">
+          <div class="container">
+              <a href="./" class="navbar-brand">
+                <img src="./assets/logo.png" alt="logo" class="logo-img">
+            </a>
+            <button type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler navbar-toggler-right">Menu
+                <i class="fa fa-bars ml-2"></i>
+            </button> 
+          </div>
+        </nav>
+      </header>
+      <!-- HERO SECTION START -->
+      <section class="hero">
+        <div class="container">
+          <div class="row py-5">
+            <div class="col-md-6">
+              <h1>Capture <br />The Flag</h1>
+              <h2 class="secondary-text mt-4">
+                <span class="thick-text">at Hacker Halted</span><br />
+                <span class="light-text">October 19-23 2020</span>
+              </h2>
+              <p class="title-body">
+                with world-renowned next-gen <br />
+                platform for <span class="blue">simulation training,</span
+                ><br />
+                <span class="turqoise">cyber capability building,</span>
+                <br /><span class="purple">resilience testing</span>
+              </p>
+            </div>
+            <div class="col-md-6">
+              <form>
+                <div class="form-group">
+                  <label for="email"
+                    >Email <span class="red">*</span></label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="charbel.munhe@gmail.com"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="username">Username*</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="username"
+                    placeholder="Username"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="name">Your name*</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    placeholder="Your name"
+                  />
+                </div>
+                <div class="row">
+                  <div class="col">
+                    <label for="name">Password*</label>
+                    <input
+                      type="password"
+                      class="form-control"
+                      placeholder="Password"
+                    />
+                  </div>
+                  <div class="col">
+                    <label for="name">Confirm Password*</label>
+                    <input
+                      type="password"
+                      class="form-control"
+                      placeholder="Confirm Password"
+                    />
+                  </div>
+                </div>
+                <hr>
+                <small>By clicking 'Register', you agree to our <span class="colored-text">Terms and Conditions</span><br> and acknowledge that you have read our <span class="colored-text">Privacy Policy</span> and <br> <span class="colored-text">Disclosure Guidelines.</span></small>
+                <br>
+                <button class="reg-btn mt-3">
+                  <a href="#">REGISTER</a>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SERVICES SECTION START -->
+      <section class="sevices py-5 mt-2 mb-5">
+        <div class="container">
+          <div class="serv-text">
+            <h2>Welcome to the new era of cyber security!</h2>
+            <p>
+              Learn, train, test, measure and improve your digital dexterity
+              <br />
+              and cyber resilience on CYBER RANGES platform and technology.
+            </p>
+          </div>
+          <div class="serv-icons">
+            <div class="row py-4">
+              <div class="col-md-4">
+                <img src="./assets/icon-1.png" alt="" />
+                <p>TRAIN</p>
+              </div>
+              <div class="col-md-4">
+                <img src="./assets/icon-2.png" alt="" />
+                <p>TEST</p>
+              </div>
+              <div class="col-md-4">
+                <img src="./assets/icon-3.png" alt="" />
+                <p>COMPETE</p>
+              </div>
+            </div>
+            <div class="row py-4">
+              <div class="col-md-4">
+                <img src="./assets/icon-4.png" alt="" />
+                <p>ASSESS</p>
+              </div>
+              <div class="col-md-4">
+                <img src="./assets/icon-5.png" alt="" />
+                <p>EVALUATE</p>
+              </div>
+              <div class="col-md-4">
+                <img src="./assets/icon-6.png" alt="" />
+                <p>GAIN</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ABOUT SECTION START -->
+      <section class="about py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <img class="left-img" src="./assets/abt1.png" alt="" />
+            </div>
+            <div class="col-md-6 text-left">
+              <h2 class="mt-5">What is a CTF?</h2>
+              <p>
+                The Hacker Halted CTF is split into seperate levels, each of<br />
+                which containing some number of flags. You can play<br />
+                through the levels in any order you want; more than<br />
+                anything else, the goal is to learn and have fun doing it.<br />
+                <br />
+                Once you enter a level, you'regoing to be searching for the<br />
+                flags, using every skill and tool in your arsenal. Flags are<br />
+                placed in various -- they might be in a file, in the<br />
+                database, stuck into source code, or otherwise -- and your
+              </p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-6 text-right">
+              <h2 class="mt-5">How to Play</h2>
+              <p>
+                CTF stands for Capture The Flag, a style of hacking event<br />
+                where you have one goal: hack in and find the flag. Flags are<br />
+                placed in various locations -- they might be in a file, in
+                the<br />
+                database, tuck into source code, or otherwise -- and your<br />
+                goal is to hunt them all down<br />
+                <br/>
+                Each flag looks something like<br />
+                <span class="code"
+                  >^FLAG^37ae568362f974017fa57f08cd215044cd6bb395c3f5e<br />
+                  5e293ee5324ba6769$FLAG$,</span
+                >
+                so you'll know the instant you
+              </p>
+            </div>
+            <div class="col-md-6">
+              <img
+                class="right-img"
+                src="./assets/MilitaryControlCentre_A.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- COUNTER SECTION START -->
+      <section class="counter py-5">
+        <div class="container py-5">
+          <div class="row">
+            <div class="col-md-3">
+              <div class="r-border">
+                <h2>+20</h2>
+              <p>Lorem Ipsum</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="r-border">
+                <h2>7</h2>
+              <p>Lorem Ipsum</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="r-border">
+                <h2>2010</h2>
+              <p>Lorem Ipsum</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="div">
+                <h2>115</h2>
+              <p>Lorem Ipsum</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- FOOTER SECTION START -->
+      <footer class="footer-section py-5">
+        <div class="container">
+          <h2 class="footer-heading" >Lorem ipsum Lorem ipsum</h2>
+          <p class="footer-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Et, cupiditate?</p>
+          <div class="row h-100 justify-content-center align-items-center">
+            <div class="col-md-6">
+              <img src="./assets/logo.png" alt="" class="footer-logo">
+            </div>
+            <div class="col-md-6">
+              <img src="./assets/HackerHalted-logo.png" alt="" class="h-h-logo">
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
